@@ -1,0 +1,13 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH="$HOME/public_html/"
+    - /bin/cp -f index.html "$DEPLOYPATH"
+    - /bin/cp -f styles.css "$DEPLOYPATH"
+    - /bin/cp -f script.js "$DEPLOYPATH"
+    - /bin/cp -f favicon.svg "$DEPLOYPATH"
+    - /bin/cp -f og-image.svg "$DEPLOYPATH"
+    - /bin/cp -f robots.txt "$DEPLOYPATH"
+    - /bin/cp -f sitemap.xml "$DEPLOYPATH"
+    - /bin/cp -f site.webmanifest "$DEPLOYPATH"
+    - /bin/cp -f .htaccess "$DEPLOYPATH"
