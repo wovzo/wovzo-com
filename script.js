@@ -214,6 +214,10 @@
   document.querySelectorAll('[data-open-email]').forEach((trigger) => {
     trigger.addEventListener('click', (e) => {
       e.preventDefault();
+      const presetTopic = trigger.getAttribute('data-topic');
+      if (presetTopic && emailTopic) {
+        emailTopic.value = presetTopic;
+      }
       openModal();
     });
   });

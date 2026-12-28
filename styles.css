@@ -849,6 +849,235 @@ button {
   color: var(--muted);
 }
 
+/* ---------- Wovzo Collab Coming Soon ---------- */
+.collab-spot {
+  padding-top: 24px;
+}
+
+.collab-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  align-items: center;
+  gap: 48px;
+  padding: 52px;
+  border-radius: var(--radius-lg);
+  border: 1px dashed rgba(255, 106, 0, 0.52);
+  background:
+    radial-gradient(circle at 88% 24%, rgba(255, 106, 0, 0.2), transparent 46%),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(255, 106, 0, 0.03) 0,
+      rgba(255, 106, 0, 0.03) 14px,
+      rgba(10, 10, 10, 0.65) 14px,
+      rgba(10, 10, 10, 0.65) 28px
+    ),
+    var(--panel);
+  overflow: hidden;
+}
+
+.collab-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.collab-kicker {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.collab-copy h2 {
+  margin: 0 0 16px;
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 4vw, 3.1rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #fff;
+}
+
+.collab-copy h2 span {
+  color: var(--orange);
+}
+
+.collab-lead {
+  margin: 0 0 24px;
+  max-width: 560px;
+  color: var(--muted);
+  font-size: 1.04rem;
+}
+
+.collab-features {
+  list-style: none;
+  margin: 0 0 30px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+}
+
+.collab-features li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.collab-features svg {
+  color: var(--orange);
+}
+
+.collab-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.collab-visual {
+  display: flex;
+  justify-content: center;
+}
+
+.phone-frame {
+  width: 244px;
+  padding: 12px;
+  border-radius: 34px;
+  background: linear-gradient(145deg, #241911, #0b0b0b);
+  border: 1.5px solid rgba(255, 106, 0, 0.45);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7), 0 0 50px rgba(255, 106, 0, 0.16);
+  transform: rotate(3deg);
+  transition: transform 0.35s ease;
+}
+
+.collab-card:hover .phone-frame {
+  transform: rotate(0deg) translateY(-4px);
+}
+
+.phone-notch {
+  width: 72px;
+  height: 12px;
+  margin: 0 auto 12px;
+  border-radius: 999px;
+  background: #050505;
+}
+
+.phone-screen {
+  background: #080808;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 20px 16px;
+  display: grid;
+  gap: 14px;
+}
+
+.app-brand {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.app-logo {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #fff;
+}
+
+.app-logo span {
+  color: var(--orange);
+}
+
+.app-tag {
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--orange);
+}
+
+.app-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(255, 106, 0, 0.12);
+  border: 1px dashed rgba(255, 106, 0, 0.6);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--orange);
+}
+
+.app-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--orange);
+  animation: livePulse 2s ease-in-out infinite;
+}
+
+.app-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 12px;
+  background: #111;
+  border: 1px solid var(--line);
+}
+
+.app-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #ff9340, var(--orange-deep));
+  flex-shrink: 0;
+}
+
+.app-avatar-alt {
+  background: linear-gradient(135deg, #2f251e, #4a3b2c);
+  border: 1px solid rgba(255, 106, 0, 0.45);
+}
+
+.app-lines {
+  display: grid;
+  gap: 6px;
+  width: 100%;
+}
+
+.app-line {
+  display: block;
+  height: 7px;
+  border-radius: 999px;
+  background: #282320;
+}
+
+.app-line-lg { width: 88%; }
+.app-line-md { width: 72%; }
+.app-line-sm { width: 48%; background: rgba(255, 106, 0, 0.35); }
+
+.app-cta {
+  text-align: center;
+  padding: 10px;
+  border-radius: 999px;
+  background: var(--orange);
+  color: #111;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
 /* ---------- Vision ---------- */
 .vision {
   background: var(--panel);
@@ -1350,6 +1579,16 @@ button {
 
   .orbit {
     max-width: 340px;
+  }
+
+  .collab-card {
+    grid-template-columns: 1fr;
+    padding: 36px 24px;
+    gap: 36px;
+  }
+
+  .phone-frame {
+    transform: none;
   }
 
   .vision-grid {
