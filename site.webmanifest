@@ -1,0 +1,16 @@
+{
+  "name": "Wovzo – Empowering Connections",
+  "short_name": "Wovzo",
+  "description": "Building businesses beyond boundaries across Affiliate Marketing, Digital Growth, Technology, and Jewellery.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#ff6a00",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
